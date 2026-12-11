@@ -1,7 +1,7 @@
 ---
-name: 01 - Add - Amend and Fixup
-about: Instructions on adding an Example to the add() function docstring.
-title: "Add Amend and Fixup"
+name: 01 - Add examples to Addition (Amend and Fixup)
+about: Add an Example to the add() function docstring and practice using amend and fixup
+title: "Add examples to Addition (Amend and Fixup)"
 labels: enhancement, help wanted
 assignees: ""
 ---

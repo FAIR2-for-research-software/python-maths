@@ -1,7 +1,7 @@
 ---
-name: 02 - Subtract - Amend and Fixup
-about: Instructions on amending and fixup the subtract functions.
-title: "Subtract Amend and Fixup"
+name: 02 - Add examples to Subtract (Amend and Fixup)
+about: Add an Example to the subtract() function docstring and practice using amend and fixup
+title: "Add examples to Subtract (Amend and Fixup)"
 labels: enhancement, help wanted
 assignees: ""
 ---
