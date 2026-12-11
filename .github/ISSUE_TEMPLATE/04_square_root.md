@@ -33,7 +33,8 @@ Add the following to the bottom `pythonmaths/arithmetic.py`.
 
 ```python
 def square_root(x: int | float) -> float:
-    """Return the square root of a number.
+    """
+    Return the square root of a number.
 
     Parameters
     ==========
